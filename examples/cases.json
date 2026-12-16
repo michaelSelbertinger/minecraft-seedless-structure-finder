@@ -1,0 +1,44 @@
+{
+  "village_a": {
+    "what": "Plains village, 2 houses, 124 cobblestone blocks (mossy or plain) read from the save file",
+    "truth": [
+      -416,
+      63,
+      -272
+    ],
+    "rot": 1,
+    "demo_r": 1000,
+    "y": "55:110",
+    "grid": 16,
+    "phase": "0,0",
+    "spacing": "34:26"
+  },
+  "village_b": {
+    "what": "Plains village, 3 houses, 323 cobblestone blocks (mossy or plain) read from the save file",
+    "truth": [
+      656,
+      76,
+      640
+    ],
+    "rot": 3,
+    "demo_r": 1500,
+    "y": "55:110",
+    "grid": 16,
+    "phase": "0,0",
+    "spacing": "34:26"
+  },
+  "ancient_wall": {
+    "what": "Ancient city wall: 48 deepslate bricks / tiles (cracked or intact) read from the save file",
+    "truth": [
+      -1372,
+      -52,
+      -1517
+    ],
+    "rot": 1,
+    "demo_r": 2000,
+    "y": "-52:-52",
+    "grid": 16,
+    "phase": "-13,-20",
+    "spacing": "24:16"
+  }
+}

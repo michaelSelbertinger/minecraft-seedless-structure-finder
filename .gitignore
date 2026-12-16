@@ -1,0 +1,6 @@
+cpufinder
+cpufinder.exe
+gpufinder.exe
+*.pdb
+*.o
+__pycache__/
